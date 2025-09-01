@@ -1,4 +1,6 @@
 import React from 'react';
+import icon from "../assets/react.svg";
+
 
 
 //CSE
@@ -277,12 +279,13 @@ const ProfHomePage = () => {
 
       {/* Dashboard */}
       <div style={{
-        backgroundColor: '#009229',
+        backgroundColor: ' #009229',
         padding: '20px',
         textAlign: 'center',
         fontSize: '22px',
         fontWeight: 'bold',
-        borderBottom: '4px solid green'
+        borderBottom: '4px solid',
+        color: 'white'
       }}>
         SMVDU Faculty Dashboard
       </div>
@@ -304,10 +307,9 @@ const ProfHomePage = () => {
                   width: '200px',
                   textAlign: 'center',
                   padding: '20px',
-                  border: '4px solid #009229',
-                  borderRadius: '10px',
+                  border: 'none',
                   boxShadow: '0 0 5px rgba(27, 245, 16, 0.1)',
-                  backgroundColor: '#EE7500'
+                  backgroundColor: '#f9f9f9ff'
                 }}
               >
                 <img
@@ -316,8 +318,6 @@ const ProfHomePage = () => {
                   style={{
                     width: '100px',
                     height: '100px',
-                    borderRadius: '50%',
-                    border: '2px solid green',
                     objectFit: 'cover',
                     marginBottom: '10px'
                   }}
