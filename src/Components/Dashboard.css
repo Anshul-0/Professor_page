@@ -1,0 +1,10 @@
+/* Dashboard.css */
+.dashboard-header {
+  background-color: #009229;
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  border-bottom: 4px solid green;
+  color: white;
+}

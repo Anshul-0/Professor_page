@@ -1,0 +1,208 @@
+{
+  "SoCSE": [
+    {
+      "name": "Dr. Sunanda",
+      "title": "Associate Professor & Head of School",
+      "image": "CSE/sunanda.png"
+    },
+    {
+      "name": "Prof. (Dr.) Manoj Kumar Gupta",
+      "title": "Professor",
+      "image": "CSE/manoj.png"
+    },
+    {
+      "name": "Prof. Ajay Kaul",
+      "title": "Professor",
+      "image": "CSE/ajay.png"
+    },
+    {
+      "name": "Dr. Baij Nath Kaushik",
+      "title": "Associate Professor",
+      "image": "CSE/baijnath.png"
+    },
+    {
+      "name": "Dr. Sonika Gupta",
+      "title": "Assistant Professor",
+      "image": "CSE/sonika.png"
+    },
+    {
+      "name": "Mr. Sanjay Kumar Sharma",
+      "title": "Assistant Professor-III",
+      "image": "CSE/c6.png"
+    },
+    {
+      "name": "Mr. Sudesh Kumar",
+      "title": "Assistant Professor",
+      "image": "CSE/c7.png"
+    },
+    {
+      "name": "Dr. Rohit Tanwar",
+      "title": "Associate Professor",
+      "image": "CSE/c8.png"
+    }
+  ],
+  "SoECE": [
+    {
+      "name": "Dr. Anil Kumar Bharadwaj",
+      "title": "Associate Professor Head of School of Electronics and Communication Engineering",
+      "image": "ECE/1.png"
+    },
+    {
+      "name": "Dr. Kumud Ranjan Jha",
+      "title": "Professor",
+      "image": "ECE/2.png"
+    },
+    {
+      "name": "Dr. Amit kumar Pandit",
+      "title": "Professor",
+      "image": "ECE/3.png"
+    },
+    {
+      "name": "Dr. Summet Gupta",
+      "title": "Professor",
+      "image": "ECE/4.png"
+    },
+    {
+      "name": "Dr. Vikram Singh",
+      "title": "Associate Professor",
+      "image": "ECE/5.png"
+    },
+    {
+      "name": "Dr. Manish Sabraj",
+      "title": "Associate Professor",
+      "image": "ECE/6.png"
+    },
+    {
+      "name": "Dr. Shashi Bhushan Kotwal",
+      "title": "Associate Professor",
+      "image": "ECE/7.png"
+    },
+    {
+      "name": "Dr. Swastik Gupta",
+      "title": "Assistant Professor",
+      "image": "ECE/8.png",
+      "email": "swastik.gupta[at]smvdu.ac.in"
+    }
+  ],
+  "SoEE": [
+    {
+      "name": "Dr. Kumud Ranjan Jha",
+      "title": "Professor Dean of faculty of Engineering  Head of School of Electrical Engineering",
+      "image": "ECE/2.png"
+    },
+    {
+      "name": "Dr. Bhola Jha",
+      "title": "Professor",
+      "image": "EE/2.png"
+    },
+    {
+      "name": "Dr. Vipan Kakkar",
+      "title": "Associate Professor",
+      "image": "EE/3.png"
+    },
+    {
+      "name": "Dr. Tirumalasetty Chiranjeevi",
+      "title": "Associate Professor",
+      "image": "EE/4.png"
+    },
+    {
+      "name": "Dr. Kamaldeep",
+      "title": "Assistant Professor",
+      "image": "EE/5.png"
+    },
+    {
+      "name": "Mr. Akash Deep",
+      "title": "Assistant Professor",
+      "image": "EE/6.png"
+    },
+    {
+      "name": "Mr. JatinKumar Soni",
+      "title": "Assistant Professor",
+      "image": "EE/7.png"
+    },
+    {
+      "name": "Dr. Ankireddy Narendra",
+      "title": "Assistant Professor",
+      "image": "EE/8.png"
+    }
+  ],
+  "SoME": [
+    {
+      "name": "Dr. Yatheshth Anand",
+      "title": "Associate Professor  Head of School of Mechanical Engineering",
+      "image": "ME/1.png"
+    },
+    {
+      "name": "Dr. Eswarmoorthy Muthusamy ",
+      "title": "Professor",
+      "image": "ME/2.png"
+    },
+    {
+      "name": "Prof. Raghvendra Kumar Mishra",
+      "title": "Professor",
+      "image": "ME/3.png"
+    },
+    {
+      "name": "Prof. Balbir Singh",
+      "title": "Professor",
+      "image": "ME/4.png"
+    },
+    {
+      "name": "Dr. Ankush Anand",
+      "title": "Professor",
+      "image": "ME/5.png"
+    },
+    {
+      "name": "Dr. Sanjay Mohan",
+      "title": "Associate Professor",
+      "image": "ME/6.png"
+    },
+    {
+      "name": "Dr. Sanjay Sharma",
+      "title": "Associate Professor",
+      "image": "ME/7.png"
+    },
+    {
+      "name": "Dr. Varun Dutta",
+      "title": "Associate Professor",
+      "image": "ME/8.png"
+    }
+  ],
+  "SoCE": [
+    {
+      "name": "Dr. V.K. Dogra",
+      "title": "Associate Professor and Head of School of Civil Engineering",
+      "image": "CE/1.png"
+    },
+    {
+      "name": "Dr. Bharat Bhushan Jindal",
+      "title": "Associate Professor",
+      "image": "CE/2.png"
+    },
+    {
+      "name": "Dr. Vaibhav Rajiv Sapkal",
+      "title": "Assistant Professor",
+      "image": "CE/3.png"
+    },
+    {
+      "name": "Dr. Rahul Sharma",
+      "title": "Assistant Professor",
+      "image": "CE/4.png"
+    },
+    {
+      "name": "Dr. Sankar Singh Kushwaha",
+      "title": "Assistant Professor",
+      "image": "CE/5.png"
+    },
+    {
+      "name": "Dr. Naqeeb Ul Islam",
+      "title": "Assistant Professor",
+      "image": "CE/6.png"
+    },
+    {
+      "name": "Dr. Yati Agarwal",
+      "title": "Assistant Professor",
+      "image": "CE/7.png"
+    }
+  ]
+}

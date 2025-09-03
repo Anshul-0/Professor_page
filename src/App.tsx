@@ -1,9 +1,9 @@
-import ProfessorsPage from './Pages/ProfHomePage';
+import {ProfHomePage} from './Pages/ProfHomePage';
 
 function App() {
   return (
     <div>
-      <ProfessorsPage />
+      <ProfHomePage />
     </div>
   );
 }
